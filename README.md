@@ -5,7 +5,7 @@ Spam messages are unwanted and often harmful messages that try to trick users in
 This project aims to build a machine learning model that can automatically classify messages as Spam or Not Spam (Ham) using natural language processing techniques.
 
 Objective
--To build a model that detects spam messages
--To apply basic NLP (Natural Language Processing)
--To use machine learning algorithms for classification
--To evaluate model accuracy
+- To build a model that detects spam messages
+- To apply basic NLP (Natural Language Processing)
+- To use machine learning algorithms for classification
+- To evaluate model accuracy
